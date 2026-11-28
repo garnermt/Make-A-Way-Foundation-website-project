@@ -628,8 +628,6 @@
             <div class="parallax-content">
                 <h1>Inclusive Events for Every Season</h1>
                 <p>Make A Way hosts family events, adult socials, sensory-friendly programs, sports, STEM opportunities, and more.</p>
-                <a href="#family-events" class="btn">See Our Events</a>
-                <a href="/get-involved" class="btn btn-outline">Get Involved</a>
             </div>
         </section>
 
