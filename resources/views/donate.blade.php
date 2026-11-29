@@ -467,7 +467,7 @@
     <!-- Header -->
     <div class="main-header">
         <a href="/">
-            <img src="{{ asset('images/scroll/MWF-27.jpg') }}" alt="Make A Way Foundation logo" class="logo">
+            <img src="{{ asset('images/scroll/MWF-48.jpg') }}" alt="Make A Way Foundation logo" class="logo">
         </a>
 
         <div class="header-right">
