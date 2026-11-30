@@ -728,7 +728,7 @@
                                 @if ($event->description)
                                     <p>{{ $event->description }}</p>
                                 @endif
-                                <a href="/get-involved?event={{ $event->id }}#volunteer" class="btn event-btn"><i class="fa-solid fa-hand-holding-heart"></i> Volunteer / Register</a>
+                                <a href="/get-involved?event={{ $event->id }}#volunteer" class="btn event-btn"><i class="fa-solid fa-hand-holding-heart"></i> Register</a>
                             </div>
                         </div>
                     @endforeach
