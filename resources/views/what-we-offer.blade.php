@@ -624,7 +624,7 @@
 
         <!-- Hero -->
         <section class="parallax hero">
-            <div class="parallax-bg" style="background-image: url('{{ asset('images/scroll/MWF-13.jpg') }}');"></div>
+            <div class="parallax-bg" style="background-image: url('{{ asset('images/scroll/MWF-49.jpg') }}'); background-position: center top;"></div>
             <div class="parallax-content">
                 <h1>Inclusive Events for Every Season</h1>
                 <p>Make A Way hosts family events, adult socials, sensory-friendly programs, sports, STEM opportunities, and more.</p>
