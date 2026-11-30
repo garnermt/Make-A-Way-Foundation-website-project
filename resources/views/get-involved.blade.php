@@ -642,7 +642,7 @@
     <div class="banner">
         <h1>Get Involved</h1>
         <p>Volunteer at an event, give, or partner with us to make a way for families in Athens and Limestone County.</p>
-        <a href="#volunteer" class="btn">Volunteer With Us</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSf0ABtmB3QXzZXF4pAj0YZ1wPM0dl7XzXPu8Ok2ik2uft0eow/viewform" target="_blank" rel="noopener" class="btn">Volunteer With Us</a>
     </div>
 
     <!-- Join us intro -->
@@ -680,7 +680,7 @@
                     <i class="fa-solid fa-hand-holding-heart"></i>
                     <h3>Volunteer</h3>
                     <p>Help set up, run activities, or greet families at one of our events.</p>
-                    <a href="#volunteer" class="btn">Sign Up</a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSf0ABtmB3QXzZXF4pAj0YZ1wPM0dl7XzXPu8Ok2ik2uft0eow/viewform" target="_blank" rel="noopener" class="btn">Sign Up</a>
                 </div>
 
                 <div class="help-card">

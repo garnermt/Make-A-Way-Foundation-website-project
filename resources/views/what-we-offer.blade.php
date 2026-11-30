@@ -805,7 +805,7 @@
                 <h2>Help keep these programs going.</h2>
                 <p>Volunteers and donations make every event and service possible.</p>
                 <a href="/donate" class="btn">Donate</a>
-                <a href="/get-involved" class="btn btn-outline">Volunteer</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSf0ABtmB3QXzZXF4pAj0YZ1wPM0dl7XzXPu8Ok2ik2uft0eow/viewform" target="_blank" rel="noopener" class="btn btn-outline">Volunteer</a>
             </div>
         </section>
 
