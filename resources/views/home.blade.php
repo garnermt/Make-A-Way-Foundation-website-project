@@ -907,7 +907,6 @@
         <div class="container who">
             <img src="{{ asset('images/home/who-we-are.jpg') }}" alt="Families at a Make A Way Foundation event">
             <div>
-                <h2>Who We Are</h2>
                 <p>Make A Way Foundation is a 501(c)(3) nonprofit serving Athens and Limestone County.</p>
                 <p>We partner with schools, churches, and community organizations to create inclusive environments for individuals with special needs.</p>
                 <ul>
