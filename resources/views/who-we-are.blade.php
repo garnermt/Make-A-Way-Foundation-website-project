@@ -530,7 +530,7 @@
         <div class="container">
             <h2 class="section-title">Our Story</h2>
             <div class="story-text">
-                <p>We are Make A Way Foundation, a team dedicated to creating sensory spaces, expanding recreational opportunities, and building connections for individuals with special needs and their families.</p>
+                <p>We are Make A Way Foundation, a team dedicated to creating sensory spaces, expanding recreational opportunities, and building connections for groups of 2 or more individuals with special needs in a learning or recreational environment.</p>
                 <p>Our story began with co-founder Stacey Givens and her son Brooks, who was diagnosed with autism at age 3½. Seeing how sensory spaces helped Brooks focus and stay regulated, Stacey partnered with his school and received financial support from family and friends to help create Limestone County’s first sensory room. As other schools saw the benefits, requests grew.</p>
                 <p>In 2019, Stacey and Jim Moffatt founded Make A Way with a six-person team and a goal: bring sensory rooms to every Athens City and Limestone County school. We have since surpassed that goal, providing 33 rooms, including multiple spaces in some schools and replacement rooms following school rebuilds.</p>
                 <p>With 15 board members and seven advisory board members, we also offer recreational opportunities for individuals with special needs and their families, along with educational opportunities for families, educators, and law enforcement. We work to make existing activities more inclusive and create dedicated opportunities for the special needs community to connect through shared experiences.</p>
