@@ -1009,8 +1009,8 @@
     <!-- Our Impact -->
     <div class="section impact">
         <div class="container">
-            <h2 class="section-title">Our Impact</h2>
-            <p class="section-intro">Every room, event, and resource helps people with special needs learn, play, and belong.</p>
+            <h2 class="section-title">Our Mission</h2>
+            <p class="section-intro">Our mission is to provide resources to assist groups of 2 or more individuals with special needs in a learning or recreational environment.</p>
 
             <div class="cards">
                 <div class="card">
