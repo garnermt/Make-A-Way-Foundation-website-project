@@ -967,7 +967,7 @@
                     <span class="pillar-icon"><i class="fa-solid fa-people-group"></i></span>
                     <h3>Recreation</h3>
                     <p>We make room for individuals with special needs and their families to play, socialize, and enjoy community life. Through adaptive play, community holiday events, adult socials, swim days, movies, and more, we create opportunities to participate and connect with others.</p>
-                    <p>These experiences bring people together to build friendships and have fun, with inclusion at the heart of each activity. This pillar reflects our commitment to making existing activities more inclusive while offering dedicated opportunities for shared experiences.</p>
+                    <p>These experiences bring people together to build friendships and have fun, with inclusion at the heart of each activity. This pillar reflects our commitment to assist groups of 2 or more individuals with special needs in a learning or recreational environment.</p>
                     <div class="pillar-tags">
                         <span>Adaptive Play</span>
                         <span>Holiday Events</span>
