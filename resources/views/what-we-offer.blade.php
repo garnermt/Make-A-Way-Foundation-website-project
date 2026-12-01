@@ -602,11 +602,11 @@
 
                 <nav class="dropdown" id="dropdown">
                     <a href="/" class="{{ request()->is('/') ? 'active' : '' }}">Home</a>
+                    <a href="/who-we-are" class="{{ request()->is('who-we-are') ? 'active' : '' }}">Who We Are</a>
                     <a href="/mission" class="{{ request()->is('mission') ? 'active' : '' }}">Mission</a>
                     <a href="/history" class="{{ request()->is('history') ? 'active' : '' }}">History</a>
                     <a href="/what-we-offer" class="{{ request()->is('what-we-offer') ? 'active' : '' }}">What We Offer</a>
                     <a href="/get-involved" class="{{ request()->is('get-involved') ? 'active' : '' }}">Get Involved</a>
-                    <a href="/who-we-are" class="{{ request()->is('who-we-are') ? 'active' : '' }}">Who We Are</a>
                     <a href="/partners" class="{{ request()->is('partners') ? 'active' : '' }}">Partners &amp; Supporters</a>
                 </nav>
             </div>
