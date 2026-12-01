@@ -8,13 +8,9 @@ Route::get('/', function () {
     return view('home');
 });
 
-Route::get('/mission', function () {
-    return view('mission');
-});
+Route::redirect('/mission', '/');
 
-Route::get('/history', function () {
-    return view('history');
-});
+Route::redirect('/history', '/who-we-are');
 
 Route::get('/what-we-offer', function () {
     return view('what-we-offer');

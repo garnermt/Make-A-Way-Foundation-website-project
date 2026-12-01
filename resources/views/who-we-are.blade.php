@@ -509,8 +509,6 @@
                 <nav class="dropdown" id="dropdown">
                     <a href="/">Home</a>
                     <a href="/who-we-are">Who We Are</a>
-                    <a href="/mission">Mission</a>
-                    <a href="/history">History</a>
                     <a href="/what-we-offer">What We Offer</a>
                     <a href="/get-involved">Get Involved</a>
                     <a href="/partners">Partners &amp; Supporters</a>
@@ -522,7 +520,7 @@
     <!-- Banner -->
     <div class="banner">
         <h1>Who We Are</h1>
-        <p>A team dedicated to creating sensory spaces, expanding recreational opportunities, and building connections for individuals with special needs and their families.</p>
+        <p>A team dedicated to creating sensory spaces, expanding recreational opportunities, and building connections for groups of 2 or more individuals with special needs in a learning or recreational environment.</p>
     </div>
 
     <!-- Our story -->
@@ -666,8 +664,6 @@
 
                     <div class="footer-links" id="footer-links">
                         <a href="/">Home</a>
-                        <a href="/mission">Mission</a>
-                        <a href="/history">History</a>
                         <a href="/what-we-offer">What We Offer</a>
                         <a href="/get-involved">Get Involved</a>
                         <a href="/who-we-are">Who We Are</a>

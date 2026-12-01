@@ -628,8 +628,6 @@
                 <nav class="dropdown" id="dropdown">
                     <a href="/">Home</a>
                     <a href="/who-we-are">Who We Are</a>
-                    <a href="/mission">Mission</a>
-                    <a href="/history">History</a>
                     <a href="/what-we-offer">What We Offer</a>
                     <a href="/get-involved">Get Involved</a>
                     <a href="/partners">Partners &amp; Supporters</a>
@@ -876,8 +874,6 @@
 
                     <div class="footer-links" id="footer-links">
                         <a href="/">Home</a>
-                        <a href="/mission">Mission</a>
-                        <a href="/history">History</a>
                         <a href="/what-we-offer">What We Offer</a>
                         <a href="/get-involved">Get Involved</a>
                         <a href="/who-we-are">Who We Are</a>
